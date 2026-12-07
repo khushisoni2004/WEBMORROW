@@ -1,0 +1,1 @@
+import type {MetadataRoute} from 'next';import {projects} from '@/data/projects';import {brand} from '@/data/brand';export default function sitemap():MetadataRoute.Sitemap{return ['','/work','/services','/about','/contact','/build','/preview',...projects.map(p=>`/work/${p.slug}`)].map(path=>({url:`${brand.siteUrl}${path}`,lastModified:new Date()}))}

@@ -1,0 +1,30 @@
+<svg width="1200" height="460" viewBox="0 0 1200 460" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">WebMorrow — Build What's Next</title>
+  <desc id="desc">Animated violet and cyan engineering artwork for the WebMorrow digital studio.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="460" gradientUnits="userSpaceOnUse"><stop stop-color="#06070D"/><stop offset="0.48" stop-color="#0B0B17"/><stop offset="1" stop-color="#07131A"/></linearGradient>
+    <linearGradient id="brand" x1="240" y1="110" x2="960" y2="350" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#A855F7"><animate attributeName="stop-color" values="#A855F7;#00E5FF;#A855F7" dur="7s" repeatCount="indefinite"/></stop>
+      <stop offset="0.5" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#00E5FF"><animate attributeName="stop-color" values="#00E5FF;#A855F7;#00E5FF" dur="7s" repeatCount="indefinite"/></stop>
+    </linearGradient>
+    <radialGradient id="violetGlow"><stop stop-color="#A855F7" stop-opacity="0.36"/><stop offset="1" stop-color="#A855F7" stop-opacity="0"/></radialGradient>
+    <radialGradient id="cyanGlow"><stop stop-color="#00E5FF" stop-opacity="0.28"/><stop offset="1" stop-color="#00E5FF" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse"><path d="M42 0H0V42" stroke="#FFFFFF" stroke-opacity="0.055"/></pattern>
+    <filter id="softGlow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="8" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <clipPath id="frame"><rect x="1" y="1" width="1198" height="458" rx="30"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="460" fill="url(#bg)"/><rect width="1200" height="460" fill="url(#grid)"/>
+    <circle cx="170" cy="110" r="280" fill="url(#violetGlow)"><animate attributeName="cx" values="130;240;130" dur="10s" repeatCount="indefinite"/></circle>
+    <circle cx="1050" cy="370" r="310" fill="url(#cyanGlow)"><animate attributeName="cy" values="390;270;390" dur="12s" repeatCount="indefinite"/></circle>
+    <g opacity="0.7"><path d="M80 85H310" stroke="#A855F7" stroke-opacity="0.45"/><path d="M890 374H1120" stroke="#00E5FF" stroke-opacity="0.4"/><circle cx="80" cy="85" r="4" fill="#A855F7" filter="url(#softGlow)"><animate attributeName="cx" values="80;310;80" dur="5s" repeatCount="indefinite"/></circle><circle cx="1120" cy="374" r="4" fill="#00E5FF" filter="url(#softGlow)"><animate attributeName="cx" values="1120;890;1120" dur="5.5s" repeatCount="indefinite"/></circle></g>
+    <g transform="translate(600 230)"><ellipse rx="390" ry="132" stroke="url(#brand)" stroke-opacity="0.18" transform="rotate(-8)"/><ellipse rx="350" ry="105" stroke="#FFFFFF" stroke-opacity="0.08" transform="rotate(9)"/><circle r="176" stroke="url(#brand)" stroke-opacity="0.26" stroke-dasharray="8 18"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="28s" repeatCount="indefinite"/></circle><circle r="151" stroke="#FFFFFF" stroke-opacity="0.08" stroke-dasharray="2 12"><animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="22s" repeatCount="indefinite"/></circle></g>
+    <text x="600" y="210" fill="url(#brand)" font-family="Arial, Helvetica, sans-serif" font-size="102" font-weight="800" text-anchor="middle" letter-spacing="-5" filter="url(#softGlow)">WEBMORROW</text>
+    <text x="600" y="264" fill="#FFFFFF" fill-opacity="0.74" font-family="monospace" font-size="17" text-anchor="middle" letter-spacing="7">THE FUTURE IS DIGITAL. WE ENGINEER IT.</text>
+    <text x="600" y="317" fill="#00E5FF" font-family="monospace" font-size="14" text-anchor="middle" letter-spacing="4">&lt; BUILD WHAT'S NEXT /&gt;</text>
+    <g fill="#FFFFFF" fill-opacity="0.5" font-family="monospace" font-size="10" letter-spacing="2"><text x="42" y="42">WM / CORE / 2026</text><text x="973" y="42">ITARSI · INDIA</text><text x="42" y="426">DESIGN × CODE × GROWTH</text><text x="1012" y="426">SYSTEMS NOMINAL</text></g>
+    <rect x="-280" y="0" width="220" height="460" fill="url(#brand)" opacity="0.08" transform="skewX(-18)"><animate attributeName="x" values="-280;1480" dur="7s" repeatCount="indefinite"/></rect>
+  </g>
+  <rect x="1" y="1" width="1198" height="458" rx="30" stroke="url(#brand)" stroke-opacity="0.36" stroke-width="2"/>
+</svg>

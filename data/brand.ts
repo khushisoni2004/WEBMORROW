@@ -1,0 +1,1 @@
+export const brand = {name:'WebMorrow',tagline:"Build What’s Next.",email:process.env.NEXT_PUBLIC_BUSINESS_EMAIL,instagram:process.env.NEXT_PUBLIC_INSTAGRAM_URL,whatsapp:process.env.NEXT_PUBLIC_WHATSAPP_NUMBER,siteUrl:process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000'};

@@ -1,0 +1,4 @@
+'use server';import {redirect} from 'next/navigation';import {createServerSupabase} from '@/lib/supabase/admin';
+export async function login(data:FormData){const db=await createServerSupabase();if(!db)redirect('/admin?error=not-configured');const {error}=await db.auth.signInWithPassword({email:String(data.get('email')),password:String(data.get('password'))});if(error)redirect('/admin?error=invalid-login');redirect('/admin')}
+export async function logout(){const db=await createServerSupabase();await db?.auth.signOut();redirect('/admin')}
+export async function updateStatus(data:FormData){const db=await createServerSupabase();const {data:{user}}=await db?.auth.getUser()||{data:{user:null}};if(!user)throw new Error('Unauthorized');await db!.from('enquiries').update({status:String(data.get('status'))}).eq('id',String(data.get('id')))}
